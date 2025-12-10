@@ -1,0 +1,17 @@
+VALID ITEMS: 27
+ERRORS: 5
+
+TOTAL SPENT: 153.79
+
+BY CATEGORY:
+food: 48.40
+transport: 33.40
+other: 12.99
+home: 19.30
+entertainment: 28.20
+health: 11.50
+
+TOP EXPENSIVE:
+Cinema ticket (entertainment): 19.00
+Taxi ride (transport): 15.40
+Metro card (transport): 12.00
